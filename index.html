@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sumorai — AI Web Agency & Automation Consultancy</title>
+    <meta name="description" content="Sumorai builds AI-powered websites, voice agents, and business automation systems for growing companies. Based in Boca Raton, Florida.">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://sumorai-kai.github.io">
+    <meta property="og:title" content="Sumorai — AI Web Agency & Automation Consultancy">
+    <meta property="og:description" content="AI-powered websites, automation, and AI agents for growing businesses.">
+    <meta property="og:url" content="https://sumorai-kai.github.io">
+    <meta property="og:type" content="website">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "Sumorai",
+        "url": "https://sumorai.ai",
+        "logo": "https://sumorai.ai/logo.png",
+        "description": "AI-powered web design, automation, and AI agent platform for growing businesses.",
+        "foundingDate": "2023",
+        "founder": {
+            "@type": "Person",
+            "name": "Brad Wrenne",
+            "url": "https://sumorai.ai/about"
+        },
+        "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Boca Raton",
+            "addressRegion": "FL",
+            "addressCountry": "US"
+        },
+        "contactPoint": {
+            "@type": "ContactPoint",
+            "telephone": "+1-561-250-5855",
+            "contactType": "sales",
+            "availableLanguage": "English"
+        },
+        "sameAs": [
+            "https://linkedin.com/company/sumorai",
+            "https://x.com/gosumorai",
+            "https://www.crunchbase.com/organization/sumorai-dc86",
+            "https://climate.stripe.com/fIfjrr"
+        ]
+    }
+    </script>
+
+    <style>
+        *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+        :root {
+            --paper: #FAF8F5; --charcoal: #161616; --signal-red: #B91C30;
+            --brushed-gold: #8F6E1F; --volt-blue: #3030A8; --trust-green: #2E7D4F;
+        }
+        html { scroll-behavior: smooth; }
+        body { font-family: 'DM Sans', sans-serif; background: var(--charcoal); color: var(--paper); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+        a { color: inherit; text-decoration: none; }
+
+        .nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; padding: 20px 40px; display: flex; align-items: center; justify-content: space-between; background: rgba(22,22,22,0.9); backdrop-filter: blur(12px); border-bottom: 1px solid rgba(250,248,245,0.06); }
+        .nav-logo { display: flex; align-items: center; gap: 12px; }
+        .nav-logo svg { width: 36px; height: 36px; }
+        .nav-wordmark { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 18px; letter-spacing: -0.02em; }
+        .nav-wordmark span { color: var(--signal-red); }
+        .nav-link { font-family: 'Space Grotesk', sans-serif; font-weight: 500; font-size: 14px; letter-spacing: 0.02em; padding: 10px 24px; background: var(--signal-red); color: var(--paper); transition: background 0.2s ease; }
+        .nav-link:hover { background: #9a1728; }
+
+        .hero { min-height: 100vh; display: flex; flex-direction: column; justify-content: center; padding: 120px 40px 80px; position: relative; overflow: hidden; }
+        .hero::before { content: ''; position: absolute; top: -200px; right: -200px; width: 600px; height: 600px; background: radial-gradient(circle, rgba(48,48,168,0.08) 0%, transparent 70%); pointer-events: none; }
+        .hero::after { content: ''; position: absolute; bottom: -100px; left: -100px; width: 400px; height: 400px; background: radial-gradient(circle, rgba(185,28,48,0.05) 0%, transparent 70%); pointer-events: none; }
+        .hero-tag { font-family: 'Space Grotesk', sans-serif; font-weight: 500; font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--brushed-gold); margin-bottom: 24px; opacity: 0; animation: fadeUp 0.6s ease 0.2s forwards; }
+        .hero h1 { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(40px, 6vw, 72px); line-height: 1.05; letter-spacing: -0.03em; max-width: 800px; margin-bottom: 24px; opacity: 0; animation: fadeUp 0.6s ease 0.4s forwards; }
+        .hero h1 em { font-style: normal; color: var(--signal-red); }
+        .hero-sub { font-size: 18px; font-weight: 300; color: rgba(250,248,245,0.6); max-width: 520px; line-height: 1.7; margin-bottom: 40px; opacity: 0; animation: fadeUp 0.6s ease 0.6s forwards; }
+        .hero-cta { display: inline-flex; align-items: center; gap: 8px; font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 15px; letter-spacing: 0.02em; padding: 16px 32px; background: var(--signal-red); color: var(--paper); transition: all 0.2s ease; opacity: 0; animation: fadeUp 0.6s ease 0.8s forwards; }
+        .hero-cta:hover { background: #9a1728; transform: translateY(-1px); }
+        .hero-cta svg { width: 16px; height: 16px; transition: transform 0.2s ease; }
+        .hero-cta:hover svg { transform: translateX(3px); }
+
+        .divider { height: 1px; background: rgba(250,248,245,0.06); margin: 0 40px; }
+
+        .section { padding: 100px 40px; }
+        .section-tag { font-family: 'Space Grotesk', sans-serif; font-weight: 500; font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--brushed-gold); margin-bottom: 16px; }
+        .section h2 { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(28px, 4vw, 40px); letter-spacing: -0.02em; margin-bottom: 56px; }
+
+        .capabilities { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1px; background: rgba(250,248,245,0.06); }
+        .capability { background: var(--charcoal); padding: 40px; display: flex; flex-direction: column; gap: 16px; }
+        .capability-icon { width: 40px; height: 40px; display: flex; align-items: center; justify-content: center; background: rgba(185,28,48,0.1); color: var(--signal-red); }
+        .capability-icon svg { width: 20px; height: 20px; }
+        .capability h3 { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 18px; letter-spacing: -0.01em; }
+        .capability p { font-size: 15px; font-weight: 300; color: rgba(250,248,245,0.5); line-height: 1.7; }
+
+        .projects { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 1px; background: rgba(250,248,245,0.06); }
+        .project { background: var(--charcoal); padding: 48px 40px; display: flex; flex-direction: column; gap: 20px; }
+        .project-meta { display: flex; align-items: center; gap: 12px; }
+        .project-type { font-family: 'Space Grotesk', sans-serif; font-weight: 500; font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; padding: 4px 10px; background: rgba(185,28,48,0.1); color: var(--signal-red); }
+        .project-location { font-size: 13px; font-weight: 300; color: rgba(250,248,245,0.35); }
+        .project h3 { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 22px; letter-spacing: -0.01em; line-height: 1.3; }
+        .project p { font-size: 15px; font-weight: 300; color: rgba(250,248,245,0.5); line-height: 1.7; }
+        .project-stats { display: flex; gap: 24px; margin-top: 4px; }
+        .stat { display: flex; flex-direction: column; gap: 2px; }
+        .stat-value { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 24px; color: var(--paper); }
+        .stat-label { font-size: 12px; font-weight: 400; color: rgba(250,248,245,0.35); letter-spacing: 0.02em; }
+        .project-link { font-family: 'Space Grotesk', sans-serif; font-weight: 500; font-size: 14px; color: var(--signal-red); display: inline-flex; align-items: center; gap: 6px; margin-top: auto; transition: gap 0.2s ease; }
+        .project-link:hover { gap: 10px; }
+        .project-link svg { width: 14px; height: 14px; }
+
+        .tech-grid { display: flex; flex-wrap: wrap; gap: 12px; }
+        .tech-tag { font-family: 'Space Grotesk', sans-serif; font-weight: 500; font-size: 13px; padding: 8px 16px; border: 1px solid rgba(250,248,245,0.1); color: rgba(250,248,245,0.5); transition: all 0.2s ease; }
+        .tech-tag:hover { border-color: var(--signal-red); color: var(--paper); }
+
+        .footer-cta { padding: 100px 40px; text-align: center; position: relative; }
+        .footer-cta::before { content: ''; position: absolute; top: 0; left: 50%; transform: translateX(-50%); width: 200px; height: 1px; background: linear-gradient(90deg, transparent, rgba(250,248,245,0.1), transparent); }
+        .footer-cta h2 { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: clamp(28px, 4vw, 44px); letter-spacing: -0.02em; margin-bottom: 16px; }
+        .footer-cta p { font-size: 16px; font-weight: 300; color: rgba(250,248,245,0.5); margin-bottom: 40px; }
+        .footer-cta .hero-cta { opacity: 1; animation: none; }
+
+        .footer { padding: 40px; border-top: 1px solid rgba(250,248,245,0.06); display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 20px; }
+        .footer-left { font-size: 13px; color: rgba(250,248,245,0.3); }
+        .footer-links { display: flex; gap: 24px; }
+        .footer-links a { font-family: 'Space Grotesk', sans-serif; font-size: 13px; font-weight: 500; color: rgba(250,248,245,0.4); transition: color 0.2s ease; }
+        .footer-links a:hover { color: var(--paper); }
+
+        @keyframes fadeUp { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: translateY(0); } }
+
+        @media (max-width: 768px) {
+            .nav { padding: 16px 20px; }
+            .hero { padding: 100px 20px 60px; }
+            .section { padding: 60px 20px; }
+            .capability { padding: 28px 20px; }
+            .project { padding: 32px 20px; }
+            .project-stats { gap: 16px; }
+            .footer-cta { padding: 60px 20px; }
+            .footer { padding: 28px 20px; flex-direction: column; align-items: flex-start; }
+            .footer-links { flex-wrap: wrap; gap: 16px; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="nav">
+        <a href="https://sumorai.ai" class="nav-logo" rel="noopener">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="591 50 1211 1211"><path fill="#b91c30" d="M943.67 214.16q.16.5.18.52a.47.47 0 0 0 .71.08l5.46-5.12a.42.42 0 0 0-.33-.72q-.09.01-.45-.03 25.66-24.31 51.65-48.26c3.68-3.39 5.92-3.19 11.43-3.2q381.37-.22 672.68.01 7.54.01 15.09.42a.48.48 0 0 1 .3.83l-250.64 236.05a4.07 4.05 23.3 0 1-2.78 1.1h-363.66a4.2 4.18-66.4 0 0-2.86 1.13l-76.7 71.45a.54.53-44.6 0 0-.01.78q79.3 75.95 90.18 86.64c7.96 7.81 17.37 16.51 29.75 28.43q28.66 27.61 57.21 55.29 6.08 5.9 12.29 11.09a.97.97 0 0 1 .06 1.43l-164.52 165.5a1.07 1.07 0 0 1-1.72-.3q-.02-.03-1.01-1-8.69-8.49-73.02-72.82-9.1-9.09-9.25-9.25-14.29-14.42-26.29-26.14-2.62-2.56-16.59-16.4-27.4-27.14-55.34-54.88c-5.3-5.27-11.5-10.82-16.71-16.34-7.43-7.85-17.79-17.06-25.37-24.91q-6.49-6.73-15.77-15.82c-11.62-11.38-18.64-18.69-28.27-27.93-9.07-8.7-15.85-15.58-32.48-32.04q-27.88-27.59-49.34-49.01-1.86-1.85-3.05-2.77a.46.45-48 0 1-.03-.69z"/><path fill="#f0ebe3" d="M701.99 1152.67a.24.24 0 0 1-.16-.41c9.27-8.29 17.92-17.06 27.04-25.54q12.44-11.56 16.85-15.75c70.65-67.11 137.96-130.37 206.22-195.94a2.32 2.3 22.7 0 1 1.61-.65h349.84a2.86 2.83 23 0 0 1.96-.78l80.72-76.73a.33.33 0 0 0-.01-.48q-11.83-11.12-21.87-20.83-22.16-21.43-163.39-157.11-3.2-3.07-6.38-6.74a1.27 1.26-43.3 0 1 .06-1.72l164.07-166.2a1.12 1.11 44.5 0 1 1.58-.01l358.09 353.5a.86.85-44.8 0 1-.01 1.22l-329.44 313.16a3.71 3.67-66.4 0 1-2.53 1.01z"/></svg>
+            <span class="nav-wordmark">SUMORAI<span>.AI</span></span>
+        </a>
+        <a href="https://sumorai.ai/contact" class="nav-link" rel="noopener">Get in Touch</a>
+    </nav>
+
+    <section class="hero">
+        <p class="hero-tag">AI Web Agency — Boca Raton, FL</p>
+        <h1>We build <em>AI-powered</em> systems for growing businesses</h1>
+        <p class="hero-sub">High-performance websites, intelligent voice and chat agents, and business automation — designed for companies that have outgrown their DIY setup.</p>
+        <a href="https://sumorai.ai" class="hero-cta" rel="noopener">
+            Visit Sumorai.AI
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor"><path stroke-linecap="square" stroke-linejoin="miter" d="M4.5 12h15m0 0l-6.75-6.75M19.5 12l-6.75 6.75"/></svg>
+        </a>
+    </section>
+
+    <div class="divider"></div>
+
+    <section class="section">
+        <p class="section-tag">What We Build</p>
+        <h2>Three lanes. One team.</h2>
+        <div class="capabilities">
+            <div class="capability">
+                <div class="capability-icon"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="square" d="M6.75 7.5l3 2.25-3 2.25m4.5 0h3M3.75 3h16.5v18H3.75V3z"/></svg></div>
+                <h3>Website Design & Development</h3>
+                <p>Custom Next.js websites engineered for speed, conversion, and search visibility. Every site ships with Lighthouse scores above 90 and a design system that scales.</p>
+            </div>
+            <div class="capability">
+                <div class="capability-icon"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="square" d="M8.625 12a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0H8.25m4.125 0a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0H12m4.125 0a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0h-.375M21 12c0 4.556-4.03 8.25-9 8.25a9.764 9.764 0 01-2.555-.337A5.972 5.972 0 015.41 20.97a5.969 5.969 0 01-.474-.065 4.48 4.48 0 00.978-2.025c.09-.457-.133-.901-.467-1.226C3.93 16.178 3 14.189 3 12c0-4.556 4.03-8.25 9-8.25s9 3.694 9 8.25z"/></svg></div>
+                <h3>AI Agents & Voice</h3>
+                <p>Multi-channel AI agents that handle voice calls, webchat, email, and SMS around the clock. Persistent memory across channels means every interaction builds on the last.</p>
+            </div>
+            <div class="capability">
+                <div class="capability-icon"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="square" d="M3.75 13.5l10.5-11.25L12 10.5h8.25L9.75 21.75 12 13.5H3.75z"/></svg></div>
+                <h3>Business Automation</h3>
+                <p>Workflow automation that connects your CRM, scheduling, invoicing, and communication tools into a single intelligent system. Less manual work, fewer dropped balls.</p>
+            </div>
+        </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <section class="section">
+        <p class="section-tag">Project Highlights</p>
+        <h2>Real work. Real results.</h2>
+        <div class="projects">
+            <div class="project">
+                <div class="project-meta">
+                    <span class="project-type">Website</span>
+                    <span class="project-location">Delray Beach, FL</span>
+                </div>
+                <h3>Luxury Custom Home Builder — Full Website Rebuild</h3>
+                <p>Redesigned and rebuilt the web presence for a luxury custom home builder with a 43-home portfolio in South Florida. The new site features a custom Next.js architecture with optimized image delivery, permit-ready project showcases, and a conversion-focused design system built for the high-end residential market.</p>
+                <div class="project-stats">
+                    <div class="stat">
+                        <span class="stat-value">100</span>
+                        <span class="stat-label">Lighthouse Desktop</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-value">43</span>
+                        <span class="stat-label">Home Portfolio</span>
+                    </div>
+                </div>
+                <a href="https://sumorai.ai/services/website-design" class="project-link" rel="noopener">
+                    Learn about our web design services
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor"><path stroke-linecap="square" d="M4.5 12h15m0 0l-6.75-6.75M19.5 12l-6.75 6.75"/></svg>
+                </a>
+            </div>
+            <div class="project">
+                <div class="project-meta">
+                    <span class="project-type">AI Agent</span>
+                    <span class="project-location">South Florida</span>
+                </div>
+                <h3>AI Employee Platform — Multi-Channel Voice & Chat Agent</h3>
+                <p>Built a proprietary AI Employee platform that deploys white-labeled intelligent agents for businesses. Each agent handles inbound voice calls, webchat conversations, email, and SMS from a single persistent memory — so every customer interaction picks up where the last one left off, regardless of channel.</p>
+                <div class="project-stats">
+                    <div class="stat">
+                        <span class="stat-value">4</span>
+                        <span class="stat-label">Channels</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-value">24/7</span>
+                        <span class="stat-label">Availability</span>
+                    </div>
+                </div>
+                <a href="https://sumorai.ai/services/ai-automation" class="project-link" rel="noopener">
+                    Learn about our AI automation services
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor"><path stroke-linecap="square" d="M4.5 12h15m0 0l-6.75-6.75M19.5 12l-6.75 6.75"/></svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <div class="divider"></div>
+
+    <section class="section">
+        <p class="section-tag">Built With</p>
+        <h2>Modern infrastructure. No shortcuts.</h2>
+        <div class="tech-grid">
+            <span class="tech-tag">Next.js</span>
+            <span class="tech-tag">React</span>
+            <span class="tech-tag">TypeScript</span>
+            <span class="tech-tag">Tailwind CSS</span>
+            <span class="tech-tag">Supabase</span>
+            <span class="tech-tag">Vercel</span>
+            <span class="tech-tag">Cloudflare</span>
+            <span class="tech-tag">Stripe</span>
+            <span class="tech-tag">OpenAI</span>
+            <span class="tech-tag">Anthropic Claude</span>
+            <span class="tech-tag">Google Gemini</span>
+            <span class="tech-tag">LiveKit</span>
+            <span class="tech-tag">Pinecone</span>
+            <span class="tech-tag">Docker</span>
+        </div>
+    </section>
+
+    <section class="footer-cta">
+        <h2>Build it. Ship it. Win.</h2>
+        <p>Ready to stop duct-taping your tech stack together?</p>
+        <a href="https://sumorai.ai/contact" class="hero-cta" rel="noopener">
+            Start a Project
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor"><path stroke-linecap="square" stroke-linejoin="miter" d="M4.5 12h15m0 0l-6.75-6.75M19.5 12l-6.75 6.75"/></svg>
+        </a>
+    </section>
+
+    <footer class="footer">
+        <span class="footer-left">&copy; 2026 Sumorai.AI — Boca Raton, FL</span>
+        <div class="footer-links">
+            <a href="https://sumorai.ai" rel="noopener">sumorai.ai</a>
+            <a href="https://sumorai.ai/services" rel="noopener">Services</a>
+            <a href="https://sumorai.ai/about" rel="noopener">About</a>
+            <a href="https://sumorai.ai/contact" rel="noopener">Contact</a>
+            <a href="https://linkedin.com/company/sumorai" rel="noopener">LinkedIn</a>
+            <a href="https://x.com/gosumorai" rel="noopener">X / Twitter</a>
+        </div>
+    </footer>
+
+</body>
+</html>
